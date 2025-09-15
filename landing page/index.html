@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Meu Portfólio </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>Meu Portfólio - Vinicius Leite</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#curriculo">Currículo</a>
+      <a href="#github">GitHub</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <img src="img/atividade.jpg" alt="Minha Foto">
+      <h1>Bem-vindo ao meu Portfólio</h1>
+      <p>Sou estudante de tecnologia e desenvolvimento web.</p>
+
+      <h2>Resumo Acadêmico</h2>
+      <p>Fundamental e Médio concluídos. Atualmente cursando faculdade de tecnologia. Estudando HTML, CSS, JS, Banco de Dados.</p>
+
+      <h2>Objetivos Profissionais</h2>
+      <p>Trabalhar como desenvolvedor full stack e criar soluções digitais inovadoras.</p>
+
+      <h2>Hobbies</h2>
+      <p>Futebol, música e jogos online.</p>
+
+      <h2>Participações</h2>
+      <ul>
+        <li>Palestra sobre Inovação (2023)</li>
+        <li>Feira de Tecnologia (2024)</li>
+      </ul>
+
+      <h2>Áudio e Vídeo</h2>
+      <audio controls>
+        <source src="audio/Alee - 24 - TUDO DE NOVO feat. Filipe Ret (prod. QualyWav1) - VIDEOCLIPE OFICIAL.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+      </audio>
+      <br><br>
+      <iframe 
+  width="560" 
+  height="315" 
+  src="https://www.youtube.com/embed/i54RfrWOgVc" 
+  title="Vídeo incorporado do YouTube" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+
+
+    </div>
+  </section>
+
+  <section id="curriculo">
+    <div class="container">
+      <h1>Currículo</h1>
+      <h2>Experiências</h2>
+      <p>Atualmente estou Estágiando em TI, faço Geoprocessamento para um empresa terceirizada para arcelor, mas ja trabalhei de estagiario em comercios locais, fazendo vendas etc</p>
+
+      <h2>Formação</h2>
+      <table>
+        <tr><th>Curso</th><th>Instituição</th><th>Ano</th></tr>
+        <tr><td>Ensino Médio</td><td>Escola Seb</td><td>2019</td></tr>
+        <tr><td>Tecnologia</td><td>Universidade Vila Velha</td><td>2025 (cursando)</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="github">
+    <div class="container">
+      <h1>GitHub</h1>
+      <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="100" alt="GitHub">
+      <p>Confira meus projetos e contribuições no GitHub:</p>
+      <a href="https://github.com/viniciusleite288" target="_blank">Acesse meu GitHub</a>
+    </div>
+  </section>
+ 
+  <section id="servicos">
+    <div class="container">
+      <h1>Serviços</h1>
+      <p>Ofereço serviços de criação de websites profissionais e personalizados.</p>
+
+      <h2>Tipos de sites</h2>
+      <ul>
+        <li>Restaurante</li>
+        <li>Academia</li>
+        <li>Livraria</li>
+        <li>Cafeteria</li>
+        <li>Escolinha de Futebol/Vôlei</li>
+      </ul>
+
+      <h2>Preços</h2>
+      <table>
+        <tr><th>Tipo de Site</th><th>Preço</th></tr>
+        <tr><td>Estático (1-2 páginas)</td><td>R$ 300,00</td></tr>
+        <tr><td>Estático (3-5 páginas)</td><td>R$ 600,00</td></tr>
+        <tr><td>Estático (+5 páginas)</td><td>R$ 900,00</td></tr>
+        <tr><td>Dinâmico</td><td>R$ 1.500,00</td></tr>
+        <tr><td>Avançado</td><td>R$ 2.500,00</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <h1>Contato</h1>
+      <form id="formContato">
+        <input type="text" placeholder="Nome completo" required>
+        <input type="tel" placeholder="Telefone">
+        <input type="email" placeholder="E-mail" required>
+
+        <label><input type="checkbox"> Pessoa Física</label>
+        <label><input type="checkbox"> Pessoa Jurídica</label>
+
+        <label for="horario">Melhor horário para contato:</label>
+        <select id="horario">
+          <option>Manhã</option>
+          <option>Tarde</option>
+          <option>Noite</option>
+        </select>
+
+        <label for="servico">Tipo de serviço:</label>
+        <select id="servico">
+          <option>Site Estático</option>
+          <option>Site Dinâmico</option>
+          <option>Avançado</option>
+        </select>
+
+        <textarea rows="5" placeholder="Descrição do projeto"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+ 
+  <footer>
+    <p>© 2025 - Meu Portfólio | Desenvolvido por Mim</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
